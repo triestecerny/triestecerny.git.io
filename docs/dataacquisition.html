@@ -148,6 +148,10 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
     <a class="nav-link active" href="./dataacquisition.html" aria-current="page"> 
 <span class="menu-text">Data Acquisiton</span></a>
   </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./book-reflection.html"> 
+<span class="menu-text">Book Reflection Blog</span></a>
+  </li>  
 </ul>
           </div> <!-- /navcollapse -->
             <div class="quarto-navbar-tools">
@@ -223,12 +227,12 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </section>
 <section id="ethics-and-scraping-practices" class="level2">
 <h2 class="anchored" data-anchor-id="ethics-and-scraping-practices">3. Ethics and Scraping Practices</h2>
-<p>When gathering data from e-commerce platforms, respecting site terms and server performance is paramount. To ensure responsible data collection and ethical scraping practices: * <strong>Rate Limiting:</strong> Added deliberate pauses (<code>time.sleep(3)</code>) between requests to avoid overwhelming Etsy’s servers or triggering denial-of-service concerns. * <strong>Headers:</strong> Utilized transparent browser User-Agent headers to properly identify our script sessions. * <strong>Privacy Compliance:</strong> Only public-facing marketplace metadata (titles, prices, estimated review volumes, and digital flags) was collected; no personally identifiable information (PII) or user data was scraped.</p>
+<p>When gathering data from e-commerce platforms, respecting site terms and server performance is paramount. To ensure responsible data collection and ethical scraping practices: I did the following:” * <strong>Rate Limiting:</strong> Added deliberate pauses (<code>time.sleep(3)</code>) between requests to avoid overwhelming Etsy’s servers or triggering denial-of-service concerns. * <strong>Headers:</strong> Utilized transparent browser User-Agent headers to properly identify our script sessions. * <strong>Privacy Compliance:</strong> Only public-facing marketplace metadata (titles, prices, estimated review volumes, and digital flags) was collected; no personally identifiable information (PII) or user data was scraped.</p>
 </section>
 <section id="data-collection-walkthrough" class="level2">
 <h2 class="anchored" data-anchor-id="data-collection-walkthrough">4. Data Collection Walkthrough</h2>
 <p>To assemble this original dataset of <strong>250 observations</strong> across <strong>5 key features</strong>, we used Python with <code>pandas</code> and structured parsing. Below is a summary of how a developer or classmate can get started with a similar web scraping project:</p>
-<div id="d11fcc9a" class="cell" data-execution_count="1">
+<div id="b3bf186b" class="cell" data-execution_count="1">
 <details class="code-fold">
 <summary>Code</summary>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> time</span>

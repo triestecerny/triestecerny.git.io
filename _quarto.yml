@@ -14,6 +14,8 @@ website:
         text: F1 Tutorial
       - href: dataacquisition.qmd
         text: Data Acquisiton
+      - href: book-reflection.qmd
+        text: Book Reflection Blog
 
 format:
   html:
